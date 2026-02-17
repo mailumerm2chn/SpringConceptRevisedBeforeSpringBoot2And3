@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<bean id="car" class="io.capgemini.SpringConceptRevised.Car">
+		<!-- If Car has dependencies, wire them here -->
+		<property name="engine" ref="engine" />
+	</bean>
+
+	<!-- Example dependency <bean id="engine" class="io.capgemini.SpringConceptRevised.Engine"> 
+		<property name="horsePower" value="200"/> </bean> -->
+	<bean id="engine" class="io.capgemini.SpringConceptRevised.Engine">
+		<property name="name" value="Hondai" />
+	</bean>
+
+</beans>
